@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "松风茶境 · Zen Music",
+    "themeColor": "#07120f",
+    "lang": "zh-CN"
+  },
+  "brand": {
+    "show": false,
+    "seal": "放<br>鬆",
+    "main": "茶",
+    "en": "zen<br>music",
+    "vertical": "韵清音"
+  },
+  "palette": {
+    "ink": "#f7f0df",
+    "gold": "#d8bd8b",
+    "panel": "rgba(8,18,16,.86)"
+  },
+  "defaults": {
+    "sceneMode": "auto",
+    "sceneInterval": 45,
+    "captionInput": "距离好事发生还有",
+    "textColor": "#fff4df",
+    "speedInput": 34,
+    "floatInput": "心静茶香 · 云淡风轻 · 慢煮时光",
+    "volume": 0.65,
+    "shuffle": false,
+    "loop": true
+  },
+  "ranges": {
+    "sceneInterval": { "min": 15, "max": 120, "step": 1, "unit": "秒" },
+    "speedInput": { "min": 0, "max": 160, "step": 1, "unit": "" },
+    "volume": { "min": 0, "max": 1, "step": 0.01, "unit": "" }
+  },
+  "scene": {
+    "startIndex": 0,
+    "fadeMs": 2200,
+    "autoAdvance": true
+  },
+  "camera": {
+    "baseScale": 1.18,
+    "autoOrbit": true,
+    "orbitPeriodSec": 96,
+    "dollyAmplitude": 0.022,
+    "dollyPeriodSec": 31,
+    "pointerStrength": 0.55,
+    "gyroStrength": 0.6,
+    "pointerSmoothing": 0.045,
+    "imageSize": [2048, 1152],
+    "depth": { "far": 0.55, "backdrop": 1.0, "mid": 1.35, "near": 1.9 }
+  },
+  "countdown": {
+    "defaultOffsetMinutes": 60,
+    "roundToMinute": true,
+    "tickMs": 250,
+    "dateLabel": "静心 · 品茶 · 听风",
+    "expiredLabel": "美好时刻，已经开始",
+    "fallbackCaption": "距离目标还有"
+  },
+  "floatText": {
+    "alpha": 0.76,
+    "sizeMin": 16,
+    "sizeMax": 25,
+    "shadowBlur": 8,
+    "pad": 45,
+    "separator": "[·|，,]"
+  },
+  "particles": {
+    "smoke": {
+      "count": 26,
+      "rise": 26,
+      "drift": 12,
+      "sway": 0.9,
+      "radius": [5, 12],
+      "grow": 0.018,
+      "life": 150,
+      "color": "232,238,232",
+      "maxAlpha": 0.12
+    },
+    "petal": {
+      "count": 36,
+      "fall": [22, 48],
+      "wind": [8, 22],
+      "size": [2, 5],
+      "alpha": 0.72,
+      "spin": 0.02
+    },
+    "rain": {
+      "count": 90,
+      "fall": [420, 700],
+      "wind": [40, 90],
+      "alpha": 0.22,
+      "length": 14
+    },
+    "haze": {
+      "count": 6,
+      "alpha": 0.05
+    }
+  },
+  "player": {
+    "playlist": "music/playlist.json",
+    "playlistCandidates": ["music/playlist.json", "Music/playlist.json"],
+    "scanDirs": ["music/", "Music/"],
+    "audioExt": [".mp3", ".wav", ".ogg", ".m4a", ".aac", ".flac", ".opus", ".webm"],
+    "trackSub": "松风入耳 · 静心聆听",
+    "emptyTitle": "尚未选择音乐",
+    "emptySub": "将音乐文件放入 music 文件夹",
+    "emptyHint": "未发现曲目：请确认音乐文件与 playlist.json 位于 music/ 目录，且 playlist.json 中列出了曲目"
+  },
+  "panel": {
+    "fullscreenHotkey": "f",
+    "revealIcon": "☰",
+    "collapseIcon": "✕",
+    "sceneNamesAsButtons": true
+  },
+  "scenes": [
+    {
+      "name": "梅庭听雪",
+      "image": "assets/scenes/scene-0.jpg",
+      "filter": "saturate(.9) brightness(.84)",
+      "incense": [0.450, 0.742],
+      "blooms": [[0.78, 0.40, 0.10], [0.88, 0.30, 0.08], [0.72, 0.52, 0.07]],
+      "branches": [{ "x": 0.99, "y": 0.34, "len": 0.27, "angle": 2.92, "kind": "plum" }],
+      "effects": ["smoke", "petal", "haze"],
+      "wind": [10, -1],
+      "fallTo": 0.97,
+      "petalColor": "#f6e8df",
+      "branchColor": "#2a2622",
+      "bloomColor": "#f4ece2"
+    },
+    {
+      "name": "竹院听雨",
+      "image": "assets/scenes/scene-1.jpg",
+      "filter": "saturate(.86) brightness(.8)",
+      "incense": [0.600, 0.784],
+      "blooms": [],
+      "branches": [{ "x": 0.94, "y": 0.04, "len": 0.22, "angle": 3.75, "kind": "bamboo" }],
+      "effects": ["smoke", "rain", "haze"],
+      "wind": [-8, -1],
+      "fallTo": 0.98,
+      "petalColor": "#dbe8d2",
+      "branchColor": "#1d3326",
+      "bloomColor": "#cfe0bf"
+    },
+    {
+      "name": "溪亭落花",
+      "image": "assets/scenes/scene-2.jpg",
+      "filter": "saturate(.92) brightness(.86)",
+      "incense": [0.410, 0.742],
+      "blooms": [[0.20, 0.22, 0.10], [0.10, 0.35, 0.08], [0.35, 0.30, 0.07]],
+      "branches": [{ "x": 0.01, "y": 0.14, "len": 0.32, "angle": 0.18, "kind": "peach" }],
+      "effects": ["smoke", "petal", "haze"],
+      "wind": [14, -1],
+      "fallTo": 0.96,
+      "petalColor": "#f6d9dd",
+      "branchColor": "#3b352e",
+      "bloomColor": "#f4c6d2"
+    },
+    {
+      "name": "柳岸清风",
+      "image": "assets/scenes/scene-3.jpg",
+      "filter": "saturate(.9) brightness(.86)",
+      "incense": [0.588, 0.733],
+      "blooms": [[0.12, 0.10, 0.10], [0.35, 0.08, 0.09], [0.58, 0.06, 0.07]],
+      "branches": [
+        { "x": 0.12, "y": 0.00, "len": 0.42, "angle": 1.57, "kind": "willow" },
+        { "x": 0.35, "y": 0.00, "len": 0.28, "angle": 1.57, "kind": "willow" },
+        { "x": 0.58, "y": 0.00, "len": 0.18, "angle": 1.57, "kind": "willow" }
+      ],
+      "effects": ["smoke", "petal", "haze"],
+      "wind": [18, -1],
+      "fallTo": 0.94,
+      "petalColor": "#e6e2a8",
+      "branchColor": "#46542c",
+      "bloomColor": "#d9d99a"
+    }
+  ]
+}
